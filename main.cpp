@@ -34,7 +34,7 @@ public:
     void insertData() {
         system("cls");
         string ID, NAME, CONTACT, GRADE, ADDRESS;
-        cout << endl << endl;
+        cout << endl;
         cout << "ENTER ID: ";
         cin >> ID;
         cout << endl;
